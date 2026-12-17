@@ -290,7 +290,7 @@ a{text-decoration:none}
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px;margin-bottom:clamp(24px,3cqi,40px)">
       <div style="display:flex;flex-direction:column;gap:10px">
         <span style="align-self:flex-start;font-size:0.8125rem;font-weight:700;color:var(--f1-ink);background:var(--f1-pill);border-radius:999px;padding:4px 12px">使うほど認識しやすく</span>
-        <h2 style="margin:0;font-size:clamp(1.875rem,0.288rem + 3.24cqi,3.25rem);font-weight:900;line-height:1.15">辞書と修正候補</h2>
+        <h2 style="margin:0;font-size:clamp(1.875rem,0.288rem + 3.24cqi,3.25rem);font-weight:900;line-height:1.15">辞書と自動学習</h2>
       </div>
       <p style="margin:0;font-size:1rem;color:var(--muted);max-width:420px;text-wrap:pretty">iCloud Driveをオンにすると、辞書はMacとも共有されます。</p>
     </div>
@@ -306,8 +306,8 @@ a{text-decoration:none}
     </div>
     <div style="margin-top:clamp(56px,6cqi,96px);display:flex;flex-direction:column;gap:20px">
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px">
-        <h3 style="margin:0;font-size:clamp(1.5rem,0.192rem + 2.16cqi,2.125rem);font-weight:900">修正から候補を作成</h3>
-        <span style="font-size:0.9375rem;color:var(--muted)">使ううちに候補がたまります。</span>
+        <h3 style="margin:0;font-size:clamp(1.5rem,0.192rem + 2.16cqi,2.125rem);font-weight:900">2回直せば自動で覚えます</h3>
+        <span style="font-size:0.9375rem;color:var(--muted)">使ううちに覚えていきます。</span>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px">
         <div style="background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column">
@@ -319,15 +319,15 @@ a{text-decoration:none}
         <div style="padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px"><b style="font-size:0.8125rem;color:var(--leaf-ink)">02</b><span style="font-size:1rem;line-height:1.65;text-wrap:pretty">Parrotingが修正内容を記録します。</span></div>
       </div>
         <div style="background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column">
-        <div style="height:120px;background:var(--f1-base);display:flex;align-items:center;justify-content:center;padding:16px"><div style="display:flex;align-items:center;gap:8px"><span style="background:var(--bubble);border-radius:999px;padding:6px 12px;font-size:0.9375rem;font-weight:700;box-shadow:0 6px 18px var(--shadow)">修正 ×2</span><span style="color:var(--f1-ink)">→</span><span style="background:var(--f1-pill);color:var(--f1-ink);border-radius:999px;padding:6px 12px;font-size:0.9375rem;font-weight:700">候補 1件</span></div></div>
-        <div style="padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px"><b style="font-size:0.8125rem;color:var(--leaf-ink)">03</b><span style="font-size:1rem;line-height:1.65;text-wrap:pretty">同じ言葉を2回直すと、1件の候補になります。</span></div>
+        <div style="height:120px;background:var(--f1-base);display:flex;align-items:center;justify-content:center;padding:16px"><div style="display:flex;align-items:center;gap:8px"><span style="background:var(--bubble);border-radius:999px;padding:6px 12px;font-size:0.9375rem;font-weight:700;box-shadow:0 6px 18px var(--shadow)">修正 ×2</span><span style="color:var(--f1-ink)">→</span><span style="background:var(--f1-pill);color:var(--f1-ink);border-radius:999px;padding:6px 12px;font-size:0.9375rem;font-weight:700">自動で学習</span></div></div>
+        <div style="padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px"><b style="font-size:0.8125rem;color:var(--leaf-ink)">03</b><span style="font-size:1rem;line-height:1.65;text-wrap:pretty">同じ言葉を2回直すと、自動で辞書に入り、すぐに使われます。</span></div>
       </div>
         <div style="background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column">
-        <div style="height:120px;background:var(--f1-base);display:flex;align-items:center;justify-content:center;padding:16px"><div style="background:var(--bubble);border-radius:16px;padding:12px 16px;display:flex;align-items:center;gap:14px;box-shadow:0 6px 18px var(--shadow)"><span style="display:flex;flex-direction:column;font-size:0.875rem;line-height:1.4"><b>聞き間違えやすい言葉が10件たまったら、辞書に追加できます</b><span style="color:var(--leaf-ink);font-size:0.75rem">追加する言葉を確認</span></span><span style="color:var(--muted);font-size:0.8125rem;font-weight:700">✕</span></div></div>
-        <div style="padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px"><b style="font-size:0.8125rem;color:var(--leaf-ink)">04</b><span style="font-size:1rem;line-height:1.65;text-wrap:pretty">10件たまると、ホームに小さなカードが表示されます。カードを開いて内容を確認し、1回のタップで辞書に追加できます。</span></div>
+        <div style="height:120px;background:var(--f1-base);display:flex;align-items:center;justify-content:center;padding:16px"><div style="background:var(--bubble);border-radius:16px;padding:12px 16px;display:flex;align-items:center;gap:14px;box-shadow:0 6px 18px var(--shadow)"><span style="display:flex;flex-direction:column;font-size:0.875rem;line-height:1.4"><b>Alex Chan → Alex Chen</b><span style="color:var(--leaf-ink);font-size:0.75rem">自動で覚えた言葉</span></span><span style="color:var(--muted);font-size:0.8125rem;font-weight:700">元に戻す</span></div></div>
+        <div style="padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px"><b style="font-size:0.8125rem;color:var(--leaf-ink)">04</b><span style="font-size:1rem;line-height:1.65;text-wrap:pretty">「辞書」の「自動で覚えた言葉」で確認できます。「元に戻す」で外すと、もう覚えません。</span></div>
       </div>
       </div>
-      <p style="margin:0;font-size:0.875rem;color:var(--muted)">今は追加しない場合、カードを閉じると1週間表示されません。</p>
+      <p style="margin:0;font-size:0.875rem;color:var(--muted)">1日1回、AIが最近の音声入力からよく聞き間違える言葉も探します。これには自分のAIキーが必要です。1.0.9以降。</p>
     </div>
   </section>
 
